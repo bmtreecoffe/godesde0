@@ -1,14 +1,20 @@
 package main
 
 import (
-	"fmt"
-	"runtime"
+	//"fmt"
+	//"runtime"
 
-	"github.com/bmtreecoffe/godesde0/ejercicios"
-	"github.com/bmtreecoffe/godesde0/variables"
-)
+	//"fmt"
+
+	//"github.com/bmtreecoffe/godesde0/ejercicios"
+	"github.com/bmtreecoffe/godesde0/files"
+	//"github.com/bmtreecoffe/godesde0/iteraciones"
+	/* "github.com/bmtreecoffe/godesde0/ejercicios"
+	"github.com/bmtreecoffe/godesde0/teclado"
+	"github.com/bmtreecoffe/godesde0/variables" */)
 
 func main() {
+	/*
 	variables.Enteros()
 	variables.OtrasVariables()
 	estado, texto := variables.DeIntString(7654)
@@ -31,4 +37,14 @@ func main() {
 	num, tex := ejercicios.Ejercicioo1("20")
 	fmt.Println("Numero :", num)
 	fmt.Println("Texto: ", tex)
+
+	teclado.IngresoDatos()
+	
+
+	iteraciones.Iterar()
+	
+
+	files.SumaTabla()
+	*/
+	files.LeoArchivo()
 }
