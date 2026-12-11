@@ -1,11 +1,9 @@
 package main
 
-import "github.com/bmtreecoffe/godesde0/recurcion"
+import
+//"github.com/bmtreecoffe/godesde0/recurcion"
 
-//"fmt"
-//"runtime"
-
-//"fmt"
+"github.com/bmtreecoffe/godesde0/arreglos_slices"
 
 //"github.com/bmtreecoffe/godesde0/ejercicios"
 //"github.com/bmtreecoffe/godesde0/files"
@@ -42,5 +40,7 @@ func main() {
 	//files.LeoArchivo()
 	//funciones.Calculos()
 	//funciones.LlamarClosure()
-	recurcion.Exponencia(2)
+	//recurcion.Exponencia(2)
+	arreglos_slices.Arreglos()
+	//recurcion.Contenedor()
 }
