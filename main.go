@@ -1,9 +1,8 @@
 package main
 
-import
-//"github.com/bmtreecoffe/godesde0/recurcion"
+import "github.com/bmtreecoffe/godesde0/arreglos_slices"
 
-"github.com/bmtreecoffe/godesde0/arreglos_slices"
+//"github.com/bmtreecoffe/godesde0/recurcion"
 
 //"github.com/bmtreecoffe/godesde0/ejercicios"
 //"github.com/bmtreecoffe/godesde0/files"
@@ -41,6 +40,7 @@ func main() {
 	//funciones.Calculos()
 	//funciones.LlamarClosure()
 	//recurcion.Exponencia(2)
-	arreglos_slices.Arreglos()
+	//arreglos_slices.Arreglos()
 	//recurcion.Contenedor()
+	arreglos_slices.MuestroSlice()
 }
