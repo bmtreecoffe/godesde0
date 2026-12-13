@@ -1,15 +1,18 @@
 package main
 
-import "github.com/bmtreecoffe/godesde0/arreglos_slices"
+import (
+	"github.com/bmtreecoffe/godesde0/users"
+)
 
+//"github.com/bmtreecoffe/godesde0/arreglos_slices"
+//"github.com/bmtreecoffe/godesde0/mapas"
 //"github.com/bmtreecoffe/godesde0/recurcion"
-
 //"github.com/bmtreecoffe/godesde0/ejercicios"
 //"github.com/bmtreecoffe/godesde0/files"
 //"github.com/bmtreecoffe/godesde0/iteraciones"
-/* "github.com/bmtreecoffe/godesde0/ejercicios"
+//"github.com/bmtreecoffe/godesde0/ejercicios"
 //"github.com/bmtreecoffe/godesde0/teclado"
-//"github.com/bmtreecoffe/godesde0/variables" */
+//"github.com/bmtreecoffe/godesde0/variables"
 
 func main() {
 	/*
@@ -42,5 +45,7 @@ func main() {
 	//recurcion.Exponencia(2)
 	//arreglos_slices.Arreglos()
 	//recurcion.Contenedor()
-	arreglos_slices.MuestroSlice()
+	//arreglos_slices.MuestroSlice()
+	//mapas.MostrarMapas()
+	users.AltaUser()
 }
