@@ -1,8 +1,11 @@
 package main
 
 import (
-	"github.com/bmtreecoffe/godesde0/users"
+	"github.com/bmtreecoffe/godesde0/ejercicios_interfaces"
+	"github.com/bmtreecoffe/godesde0/modelos"
 )
+
+//"github.com/bmtreecoffe/godesde0/users"
 
 //"github.com/bmtreecoffe/godesde0/arreglos_slices"
 //"github.com/bmtreecoffe/godesde0/mapas"
@@ -47,5 +50,10 @@ func main() {
 	//recurcion.Contenedor()
 	//arreglos_slices.MuestroSlice()
 	//mapas.MostrarMapas()
-	users.AltaUser()
+	//users.AltaUser()
+	Jaime := new(modelos.Hombre)
+	ejercicios_interfaces.HumanosRespirando(Jaime)
+
+	Ingrid := new(modelos.Mujer)
+	ejercicios_interfaces.HumanosRespirando(Ingrid)
 }
