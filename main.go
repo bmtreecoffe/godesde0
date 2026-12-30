@@ -1,9 +1,9 @@
 package main
 
-import (
-	"github.com/bmtreecoffe/godesde0/ejercicios_interfaces"
-	"github.com/bmtreecoffe/godesde0/modelos"
-)
+import defer_panic "github.com/bmtreecoffe/godesde0/defer_Panic"
+
+//"github.com/bmtreecoffe/godesde0/ejercicios_interfaces"
+//"github.com/bmtreecoffe/godesde0/modelos"
 
 //"github.com/bmtreecoffe/godesde0/users"
 
@@ -51,9 +51,10 @@ func main() {
 	//arreglos_slices.MuestroSlice()
 	//mapas.MostrarMapas()
 	//users.AltaUser()
-	Jaime := new(modelos.Hombre)
-	ejercicios_interfaces.HumanosRespirando(Jaime)
+	//Jaime := new(modelos.Hombre)
+	//ejercicios_interfaces.HumanosRespirando(Jaime)
 
-	Ingrid := new(modelos.Mujer)
-	ejercicios_interfaces.HumanosRespirando(Ingrid)
+	//Ingrid := new(modelos.Mujer)
+	//ejercicios_interfaces.HumanosRespirando(Ingrid)
+	defer_panic.VemosDefer()
 }
